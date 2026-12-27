@@ -1,6 +1,6 @@
 > **Archived, no longer maintained**
 >
-> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. i haven't tested it on the latest game patches.
+> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. it probably won't work on newer versions of The Sims 4.
 
 # 99 Unnatural Colorful Skintones - Updated for Aliens
 
@@ -13,7 +13,7 @@ The Sims 4 · made during 1.104, last checked during 1.112
 
 [kanapuro_LikkiGreenCat_99_Colorful_Skintones.package](original/kanapuro_LikkiGreenCat_99_Colorful_Skintones.package)
 
-put the `.package` file in your Sims 4 Mods folder. i haven't checked it on newer patches.
+put the `.package` file in your Sims 4 Mods folder.
 
 ## notes / tou
 
