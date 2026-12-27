@@ -1,3 +1,7 @@
+> **Archived, no longer maintained**
+>
+> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. i haven't tested it on the latest game patches.
+
 # 99 Unnatural Colorful Skintones - Updated for Aliens
 
 Created 2/5/2024 · **Compatible as of 2/16/2025**<br>
